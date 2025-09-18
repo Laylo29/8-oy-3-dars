@@ -1,0 +1,36 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "firstname": "Muslima",
+      "lastname": "Yoqubova",
+      "age": "17",
+      "study": "Maktab",
+      "region": "Toshkent"
+    },
+    {
+      "id": "3",
+      "firstname": "Nigora",
+      "lastname": "Xasanova",
+      "age": "19",
+      "study": "Maktab",
+      "region": "Toshkent"
+    },
+    {
+      "id": "bac4",
+      "firstname": "Soliha",
+      "lastname": "Abduqodirova",
+      "age": "16",
+      "study": "maktab",
+      "region": "toshkent"
+    },
+    {
+      "id": "ac89",
+      "firstname": "Laylo",
+      "lastname": "Ismatullayeva",
+      "age": "16",
+      "study": "maktab",
+      "region": "yunusobod"
+    }
+  ]
+}
